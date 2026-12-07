@@ -2,7 +2,7 @@
   "id": "PLHh-DPsAXiAUVUVA9DpRtiYRrwgvqg8Fx",
   "title": "Musik Gruppe 2025",
   "description": "",
-  "videoCount": 5224,
+  "videoCount": 5228,
   "videos": [
     {
       "id": "sfurYfDZQAg",
@@ -3396,6 +3396,38 @@
       "duration": "7:31",
       "createdAt": 1796376948773,
       "userId": "707723d8403f2d5d5de44b254c7d091f565ae329784db7905f9dbf1133175d48"
+    },
+    {
+      "id": "7VYAkK18Rx4",
+      "title": "The Royal Philharmonic Orchestra feat Lemmy Kilmister - Eve Of Destruction",
+      "channel": "Erik .F",
+      "duration": "4:19",
+      "createdAt": 1796458825404,
+      "userId": "f02aac41ad29440ae17a0efd90ba6e14b107c3eb2b15aac51b8d6accb362e3fb"
+    },
+    {
+      "id": "c5pFylDs9ys",
+      "title": "Christone \"Kingfish\" Ingram - Hey Joe/Redbone/Old Town Road",
+      "channel": "Bad__Scooter",
+      "duration": "7:13",
+      "createdAt": 1796483376370,
+      "userId": "707723d8403f2d5d5de44b254c7d091f565ae329784db7905f9dbf1133175d48"
+    },
+    {
+      "id": "2Qlvvxj8I9k",
+      "title": "Christone \"Kingfish\" Ingram – Trail Mix Session",
+      "channel": "Red Rocks Park & Amphitheatre",
+      "duration": "23:53",
+      "createdAt": 1796483983930,
+      "userId": "707723d8403f2d5d5de44b254c7d091f565ae329784db7905f9dbf1133175d48"
+    },
+    {
+      "id": "vhTH-Fv-c-g",
+      "title": "Triste",
+      "channel": "Tom Jobim Oficial",
+      "duration": "2:10",
+      "createdAt": 1796497987088,
+      "userId": "4dfee1ab6a0da0c8a9cd52f390b96f82df65ec516d4808b278ff1a4bab77b4dd"
     },
     {
       "id": "lUl0nxtWcZs",
@@ -123796,5 +123828,5 @@
       "userId": "ada24a60a601d6812a27d2e1b855f4dc6009a20592f17ad09d525842323634d1"
     }
   ],
-  "lastFetched": "2026-12-06T18:32:09.486Z"
+  "lastFetched": "2026-12-07T08:36:16.014Z"
 }
