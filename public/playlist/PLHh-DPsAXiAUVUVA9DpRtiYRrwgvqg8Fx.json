@@ -1790,14 +1790,6 @@
       "userId": "f02aac41ad29440ae17a0efd90ba6e14b107c3eb2b15aac51b8d6accb362e3fb"
     },
     {
-      "id": "MLe0PjxoA1M",
-      "title": "Boo Williams, Classic Fingers",
-      "channel": "Blacksheep Shelter Thessaly",
-      "duration": "6:56",
-      "createdAt": 1788349237515,
-      "userId": "4dfee1ab6a0da0c8a9cd52f390b96f82df65ec516d4808b278ff1a4bab77b4dd"
-    },
-    {
       "id": "gQlMMD8auMs",
       "title": "BLACKPINK - ‘Pink Venom’ M/V",
       "channel": "BLACKPINK",
@@ -3435,6 +3427,14 @@
       "channel": "The Answer",
       "duration": "4:09",
       "createdAt": 1796921432981,
+      "userId": "707723d8403f2d5d5de44b254c7d091f565ae329784db7905f9dbf1133175d48"
+    },
+    {
+      "id": "s5A1Q0FtmFE",
+      "title": "Billy Strings - Richard Petty (Official Lyric Video)",
+      "channel": "Billy Strings",
+      "duration": "2:14",
+      "createdAt": 1797019159879,
       "userId": "707723d8403f2d5d5de44b254c7d091f565ae329784db7905f9dbf1133175d48"
     },
     {
@@ -123836,5 +123836,5 @@
       "userId": "ada24a60a601d6812a27d2e1b855f4dc6009a20592f17ad09d525842323634d1"
     }
   ],
-  "lastFetched": "2026-12-11T09:10:31.829Z"
+  "lastFetched": "2026-12-12T12:03:12.100Z"
 }
