@@ -2,7 +2,7 @@
   "id": "PLHh-DPsAXiAUVUVA9DpRtiYRrwgvqg8Fx",
   "title": "Musik Gruppe 2025",
   "description": "",
-  "videoCount": 5245,
+  "videoCount": 5254,
   "videos": [
     {
       "id": "sfurYfDZQAg",
@@ -3564,6 +3564,78 @@
       "duration": "2:32",
       "createdAt": 1797965010810,
       "userId": "4dfee1ab6a0da0c8a9cd52f390b96f82df65ec516d4808b278ff1a4bab77b4dd"
+    },
+    {
+      "id": "izTk4KGn8RA",
+      "title": "Sitting Bull - Trip Away (1971, Full Album)",
+      "channel": "Max Hepcat",
+      "duration": "45:00",
+      "createdAt": 1798100998928,
+      "userId": "707723d8403f2d5d5de44b254c7d091f565ae329784db7905f9dbf1133175d48"
+    },
+    {
+      "id": "kn4QE46VJng",
+      "title": "CHRISTOPHER S/T $1400 - 1970 US Holy Grail of Heavy Acid Rock, very rare LP",
+      "channel": "Rarest Records",
+      "duration": "40:44",
+      "createdAt": 1798130503091,
+      "userId": "707723d8403f2d5d5de44b254c7d091f565ae329784db7905f9dbf1133175d48"
+    },
+    {
+      "id": "GfZPtkqXQIA",
+      "title": "\"White Christmas\" - The Drifters",
+      "channel": "theseeker8",
+      "duration": "2:42",
+      "createdAt": 1798146789086,
+      "userId": "4dfee1ab6a0da0c8a9cd52f390b96f82df65ec516d4808b278ff1a4bab77b4dd"
+    },
+    {
+      "id": "VN97xTX4nis",
+      "title": "We Wish You a Reggae Christmas",
+      "channel": "Yellowman - Topic",
+      "duration": "3:17",
+      "createdAt": 1798199214799,
+      "userId": "ed0f5d38eced79c1b3b55d02962e68bce13cdb1b30e7d96400b3db3971c94c09"
+    },
+    {
+      "id": "iTPNaUsjksM",
+      "title": "M01 Chant I - Making of Cyborg - Kenji Kawai (Ghost in the Shell Soundtrack)",
+      "channel": "SHBK28",
+      "duration": "4:31",
+      "createdAt": 1798218670286,
+      "userId": "468cc7e78f25ea7728aa7d1c810fe0cbdb1979eb52432b9bab477d482935df39"
+    },
+    {
+      "id": "Y6kwTsEOtjI",
+      "title": "Harry Case - Air Dancer",
+      "channel": "Nino",
+      "duration": "4:25",
+      "createdAt": 1798230297021,
+      "userId": "4dfee1ab6a0da0c8a9cd52f390b96f82df65ec516d4808b278ff1a4bab77b4dd"
+    },
+    {
+      "id": "GwhkOXPts2A",
+      "title": "Peter Alexander - Hallo (Hello)",
+      "channel": "Markus Santowski",
+      "duration": "4:01",
+      "createdAt": 1798277065086,
+      "userId": "4dfee1ab6a0da0c8a9cd52f390b96f82df65ec516d4808b278ff1a4bab77b4dd"
+    },
+    {
+      "id": "cQjvFyhU7rU",
+      "title": "12 Tone Nostalgia",
+      "channel": "Duncan Mackay - Topic",
+      "duration": "8:25",
+      "createdAt": 1798400843514,
+      "userId": "4dfee1ab6a0da0c8a9cd52f390b96f82df65ec516d4808b278ff1a4bab77b4dd"
+    },
+    {
+      "id": "n1TNLU-ydLA",
+      "title": "Wang Chung - Dance Hall Days",
+      "channel": "WangChungTheBand",
+      "duration": "4:00",
+      "createdAt": 1798401143173,
+      "userId": "badd6c8e73f5025e176845ccae104b5c21e6ca3d3df4b886a59ab6d5f2eaf095"
     },
     {
       "id": "lUl0nxtWcZs",
@@ -123964,5 +124036,5 @@
       "userId": "ada24a60a601d6812a27d2e1b855f4dc6009a20592f17ad09d525842323634d1"
     }
   ],
-  "lastFetched": "2026-12-25T23:48:58.156Z"
+  "lastFetched": "2026-12-28T13:28:40.904Z"
 }
